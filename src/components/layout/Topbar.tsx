@@ -35,7 +35,7 @@ export default function Topbar() {
   }, []);
 
   return (
-    <header className="fixed top-0 left-[220px] right-0 h-16 glass-panel rounded-none border-t-0 border-r-0 border-l-0 border-b border-aura-border z-30 flex items-center justify-between px-6">
+    <header className="fixed top-0 left-[220px] right-0 h-16 bg-[#0a0a0a] rounded-none border-t-0 border-r-0 border-l-0 border-b border-white/[0.06] z-30 flex items-center justify-between px-6">
       {/* Left — Hospital Identity */}
       <div className="flex items-center gap-4">
         <div className="flex items-center gap-2.5">
@@ -59,7 +59,7 @@ export default function Topbar() {
       </div>
 
       {/* Center — Search */}
-      <div className="flex items-center gap-2 bg-white/[0.035] border border-aura-border rounded-xl px-3.5 py-2 w-72 transition-all duration-200 hover:border-aura-border-strong focus-within:border-aura-cyan/30 focus-within:bg-white/[0.05]">
+      <div className="flex items-center gap-2 bg-[#111111] border border-white/[0.08] rounded-xl px-3.5 py-2 w-72 transition-all duration-200 hover:border-white/[0.12] focus-within:border-aura-cyan/20 focus-within:bg-[#141414]">
         <Search className="w-3.5 h-3.5 text-aura-text-muted shrink-0" />
         <input
           type="text"
@@ -87,7 +87,7 @@ export default function Topbar() {
         <button className="relative p-2 rounded-xl hover:bg-white/[0.05] transition-colors group cursor-pointer">
           <Bell className="w-[18px] h-[18px] text-aura-text-dim group-hover:text-aura-text transition-colors" />
           {alertCount > 0 && (
-            <span className="absolute top-1 right-1 min-w-[16px] h-4 rounded-full bg-aura-red flex items-center justify-center text-[8px] font-bold text-white animate-pulse-glow px-0.5">
+            <span className="absolute top-1 right-1 min-w-[16px] h-4 rounded-full bg-aura-red flex items-center justify-center text-[8px] font-bold text-white px-0.5">
               {alertCount}
             </span>
           )}

@@ -73,11 +73,11 @@ function KpiCard({
   return (
     <div
       className="glass-panel p-5 animate-slide-up relative overflow-hidden group transition-all duration-300 hover:scale-[1.015] cursor-default"
-      style={{ boxShadow: `0 0 0 1px ${accentColor}08, 0 4px 24px ${accentColor}0b` }}
+      style={{ borderLeft: `2px solid ${accentColor}30` }}
     >
       {/* Ambient glow */}
       <div
-        className="absolute -top-12 -right-12 w-40 h-40 rounded-full blur-3xl opacity-[0.06] transition-opacity duration-500 group-hover:opacity-[0.12] pointer-events-none"
+        className="absolute -top-12 -right-12 w-40 h-40 rounded-full blur-3xl opacity-[0.03] transition-opacity duration-500 group-hover:opacity-[0.06] pointer-events-none"
         style={{ background: accentColor }}
       />
       {/* Bottom shimmer on hover */}
@@ -134,8 +134,7 @@ function KpiCard({
             className="h-full rounded-full transition-all duration-1000 ease-out"
             style={{
               width: `${Math.min(progress, 100)}%`,
-              background: `linear-gradient(to right, ${accentColor}99, ${accentColor})`,
-              boxShadow: `0 0 6px ${accentColor}40`,
+              background: `linear-gradient(to right, ${accentColor}80, ${accentColor})`,
             }}
           />
         </div>
@@ -162,8 +161,8 @@ export default function KpiCards() {
         trend={bedCapacity.trend}
         trendUp={bedCapacity.trendUp}
         trendIsGood={false}
-        icon={<Bed className="w-5 h-5" style={{ color: "#22d3ee" }} />}
-        accentColor="#22d3ee"
+        icon={<Bed className="w-5 h-5" style={{ color: "#5eadb8" }} />}
+        accentColor="#5eadb8"
         progress={bedCapacity.percentage}
         sparkData={bedSparkData}
       />
@@ -175,8 +174,8 @@ export default function KpiCards() {
         trend={erWaitTime.trend}
         trendUp={erWaitTime.trendUp}
         trendIsGood={!erWaitTime.trendUp}
-        icon={<Clock className="w-5 h-5" style={{ color: "#34d399" }} />}
-        accentColor="#34d399"
+        icon={<Clock className="w-5 h-5" style={{ color: "#4ebb8e" }} />}
+        accentColor="#4ebb8e"
         progress={(erWaitTime.current / erWaitTime.target) * 100}
         sparkData={erSparkData}
       />
@@ -187,8 +186,8 @@ export default function KpiCards() {
         trend={dailyAdmissions.trend}
         trendUp={dailyAdmissions.trendUp}
         trendIsGood={true}
-        icon={<UserPlus className="w-5 h-5" style={{ color: "#a855f7" }} />}
-        accentColor="#a855f7"
+        icon={<UserPlus className="w-5 h-5" style={{ color: "#9678d3" }} />}
+        accentColor="#9678d3"
         sparkData={admissionsSparkData}
       />
       <KpiCard
@@ -198,8 +197,8 @@ export default function KpiCards() {
         trend="Full"
         trendUp={true}
         trendIsGood={true}
-        icon={<Users className="w-5 h-5" style={{ color: "#fbbf24" }} />}
-        accentColor="#fbbf24"
+        icon={<Users className="w-5 h-5" style={{ color: "#d4a535" }} />}
+        accentColor="#d4a535"
         sparkData={staffSparkData}
       />
     </div>

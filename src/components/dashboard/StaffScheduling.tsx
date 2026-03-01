@@ -11,9 +11,9 @@ const shiftTimeline = [
 ];
 
 const staffByRole = [
-  { role: "Doctors", count: kpiStats.staffOnDuty.doctors, icon: "🩺", color: "#22d3ee" },
-  { role: "Nurses", count: kpiStats.staffOnDuty.nurses, icon: "👩‍⚕️", color: "#a855f7" },
-  { role: "Support", count: kpiStats.staffOnDuty.support, icon: "🛠️", color: "#34d399" },
+  { role: "Doctors", count: kpiStats.staffOnDuty.doctors, icon: "🩺", color: "#5eadb8" },
+  { role: "Nurses", count: kpiStats.staffOnDuty.nurses, icon: "👩‍⚕️", color: "#9678d3" },
+  { role: "Support", count: kpiStats.staffOnDuty.support, icon: "🛠️", color: "#4ebb8e" },
 ];
 
 const upcomingChanges = [

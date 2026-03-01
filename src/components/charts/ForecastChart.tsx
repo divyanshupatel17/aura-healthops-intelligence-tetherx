@@ -140,38 +140,38 @@ export default function ForecastChart() {
         <ComposedChart data={adjustedData} margin={{ top: 5, right: 5, bottom: 5, left: -10 }}>
           <defs>
             <linearGradient id="forecastICU" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#22d3ee" stopOpacity={0.2} />
-              <stop offset="100%" stopColor="#22d3ee" stopOpacity={0.0} />
+              <stop offset="0%" stopColor="#5eadb8" stopOpacity={0.2} />
+              <stop offset="100%" stopColor="#5eadb8" stopOpacity={0.0} />
             </linearGradient>
             <linearGradient id="forecastER" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#a855f7" stopOpacity={0.15} />
-              <stop offset="100%" stopColor="#a855f7" stopOpacity={0.0} />
+              <stop offset="0%" stopColor="#9678d3" stopOpacity={0.15} />
+              <stop offset="100%" stopColor="#9678d3" stopOpacity={0.0} />
             </linearGradient>
           </defs>
 
           <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.06)" vertical={false} />
 
           {/* Risk Bands */}
-          <ReferenceArea y1={0} y2={75} fill="#34d399" fillOpacity={0.03} />
-          <ReferenceArea y1={75} y2={90} fill="#fbbf24" fillOpacity={0.04} />
-          <ReferenceArea y1={90} y2={100} fill="#f87171" fillOpacity={0.06} />
+          <ReferenceArea y1={0} y2={75} fill="#4ebb8e" fillOpacity={0.03} />
+          <ReferenceArea y1={75} y2={90} fill="#d4a535" fillOpacity={0.04} />
+          <ReferenceArea y1={90} y2={100} fill="#d46a6a" fillOpacity={0.06} />
 
           {/* Risk band labels are via reference lines */}
-          <ReferenceLine y={75} stroke="#34d399" strokeDasharray="4 4" strokeOpacity={0.3}>
+          <ReferenceLine y={75} stroke="#4ebb8e" strokeDasharray="4 4" strokeOpacity={0.3}>
           </ReferenceLine>
-          <ReferenceLine y={90} stroke="#f87171" strokeDasharray="4 4" strokeOpacity={0.4}>
+          <ReferenceLine y={90} stroke="#d46a6a" strokeDasharray="4 4" strokeOpacity={0.4}>
           </ReferenceLine>
 
           {/* NOW line */}
           <ReferenceLine
             x="NOW"
-            stroke="#22d3ee"
+            stroke="#5eadb8"
             strokeWidth={2}
             strokeDasharray="3 3"
             label={{
               value: "NOW",
               position: "top",
-              fill: "#22d3ee",
+              fill: "#5eadb8",
               fontSize: 10,
               fontWeight: 600,
             }}
@@ -197,30 +197,30 @@ export default function ForecastChart() {
             type="monotone"
             dataKey="icuAdj"
             name="ICU"
-            stroke="#22d3ee"
+            stroke="#5eadb8"
             strokeWidth={2}
             fill="url(#forecastICU)"
             dot={false}
-            activeDot={{ r: 4, fill: "#22d3ee", stroke: "#0a0a1a", strokeWidth: 2 }}
+            activeDot={{ r: 4, fill: "#5eadb8", stroke: "#000000", strokeWidth: 2 }}
           />
           <Line
             type="monotone"
             dataKey="erAdj"
             name="ER"
-            stroke="#a855f7"
+            stroke="#9678d3"
             strokeWidth={2}
             dot={false}
-            activeDot={{ r: 4, fill: "#a855f7", stroke: "#0a0a1a", strokeWidth: 2 }}
+            activeDot={{ r: 4, fill: "#9678d3", stroke: "#000000", strokeWidth: 2 }}
             strokeDasharray="0"
           />
           <Line
             type="monotone"
             dataKey="generalAdj"
             name="General"
-            stroke="#34d399"
+            stroke="#4ebb8e"
             strokeWidth={1.5}
             dot={false}
-            activeDot={{ r: 3, fill: "#34d399", stroke: "#0a0a1a", strokeWidth: 2 }}
+            activeDot={{ r: 3, fill: "#4ebb8e", stroke: "#000000", strokeWidth: 2 }}
             strokeDasharray="4 4"
           />
         </ComposedChart>

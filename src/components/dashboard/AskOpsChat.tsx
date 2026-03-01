@@ -129,9 +129,9 @@ export default function AskOpsChat() {
   if (!chatOpen) return null;
 
   return (
-    <div className="fixed right-4 top-20 bottom-4 w-[380px] glass-panel-violet glow-violet z-50 flex flex-col animate-slide-up overflow-hidden">
+    <div className="fixed right-4 top-20 bottom-4 w-[380px] z-50 flex flex-col animate-slide-up overflow-hidden bg-[#0a0a0a] border border-white/[0.08] rounded-2xl">
       {/* Header */}
-      <div className="flex items-center justify-between px-4 py-3 border-b border-aura-border-violet">
+      <div className="flex items-center justify-between px-4 py-3 border-b border-white/[0.06] bg-[#111111] rounded-t-2xl">
         <div className="flex items-center gap-2">
           <div className="p-1.5 rounded-lg bg-aura-violet/10">
             <Sparkles className="w-4 h-4 text-aura-violet" />
@@ -240,7 +240,7 @@ export default function AskOpsChat() {
                 key={prompt}
                 onClick={() => handleQuickPrompt(prompt)}
                 disabled={isTyping}
-                className="shrink-0 text-[10px] px-2.5 py-1.5 rounded-lg bg-white/[0.04] border border-white/[0.06] text-aura-text-dim hover:text-aura-violet hover:border-aura-violet/20 transition-all cursor-pointer disabled:opacity-40"
+                className="shrink-0 text-[10px] px-2.5 py-1.5 rounded-lg bg-[#111111] border border-white/[0.08] text-aura-text-dim hover:text-aura-violet hover:border-aura-violet/15 transition-all cursor-pointer disabled:opacity-40"
               >
                 {prompt}
               </button>
@@ -251,7 +251,7 @@ export default function AskOpsChat() {
 
       {/* Input */}
       <div className="px-4 pb-4">
-        <div className="flex items-center gap-2 bg-white/[0.04] border border-aura-border-violet rounded-xl px-3 py-2">
+        <div className="flex items-center gap-2 bg-[#111111] border border-white/[0.08] rounded-xl px-3 py-2">
           <input
             type="text"
             value={input}

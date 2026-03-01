@@ -75,16 +75,16 @@ export default function OccupancyChart() {
         <AreaChart data={hourlyOccupancy} margin={{ top: 5, right: 5, bottom: 5, left: -10 }}>
           <defs>
             <linearGradient id="gradICU" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#22d3ee" stopOpacity={0.35} />
-              <stop offset="100%" stopColor="#22d3ee" stopOpacity={0.0} />
+              <stop offset="0%" stopColor="#5eadb8" stopOpacity={0.35} />
+              <stop offset="100%" stopColor="#5eadb8" stopOpacity={0.0} />
             </linearGradient>
             <linearGradient id="gradER" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#a855f7" stopOpacity={0.3} />
-              <stop offset="100%" stopColor="#a855f7" stopOpacity={0.0} />
+              <stop offset="0%" stopColor="#9678d3" stopOpacity={0.3} />
+              <stop offset="100%" stopColor="#9678d3" stopOpacity={0.0} />
             </linearGradient>
             <linearGradient id="gradGeneral" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#34d399" stopOpacity={0.25} />
-              <stop offset="100%" stopColor="#34d399" stopOpacity={0.0} />
+              <stop offset="0%" stopColor="#4ebb8e" stopOpacity={0.25} />
+              <stop offset="100%" stopColor="#4ebb8e" stopOpacity={0.0} />
             </linearGradient>
           </defs>
           <CartesianGrid
@@ -111,33 +111,33 @@ export default function OccupancyChart() {
             type="monotone"
             dataKey="icu"
             name="ICU"
-            stroke="#22d3ee"
+            stroke="#5eadb8"
             strokeWidth={highlightedMetric === "icu" ? 3 : 2}
             fill="url(#gradICU)"
             dot={false}
-            activeDot={{ r: 4, fill: "#22d3ee", stroke: "#0a0a1a", strokeWidth: 2 }}
+            activeDot={{ r: 4, fill: "#5eadb8", stroke: "#000000", strokeWidth: 2 }}
             opacity={highlightedMetric && highlightedMetric !== "icu" ? 0.3 : 1}
           />
           <Area
             type="monotone"
             dataKey="er"
             name="ER"
-            stroke="#a855f7"
+            stroke="#9678d3"
             strokeWidth={highlightedMetric === "er" ? 3 : 2}
             fill="url(#gradER)"
             dot={false}
-            activeDot={{ r: 4, fill: "#a855f7", stroke: "#0a0a1a", strokeWidth: 2 }}
+            activeDot={{ r: 4, fill: "#9678d3", stroke: "#000000", strokeWidth: 2 }}
             opacity={highlightedMetric && highlightedMetric !== "er" ? 0.3 : 1}
           />
           <Area
             type="monotone"
             dataKey="general"
             name="General"
-            stroke="#34d399"
+            stroke="#4ebb8e"
             strokeWidth={highlightedMetric === "general" ? 3 : 2}
             fill="url(#gradGeneral)"
             dot={false}
-            activeDot={{ r: 4, fill: "#34d399", stroke: "#0a0a1a", strokeWidth: 2 }}
+            activeDot={{ r: 4, fill: "#4ebb8e", stroke: "#000000", strokeWidth: 2 }}
             opacity={highlightedMetric && highlightedMetric !== "general" ? 0.3 : 1}
           />
         </AreaChart>

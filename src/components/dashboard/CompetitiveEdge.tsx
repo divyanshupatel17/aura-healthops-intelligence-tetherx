@@ -9,22 +9,22 @@ export default function CompetitiveEdge() {
       icon: Zap,
       title: "Minimal Cognitive Load",
       description: "Admins don't build reports, they receive answers",
-      color: "#22d3ee",
+      color: "#5eadb8",
       stats: "5-second status comprehension",
     },
     {
       icon: TrendingUp,
       title: "Predictive, Not Reactive",
       description: "Fixing tomorrow's overflow, today",
-      color: "#a855f7",
+      color: "#9678d3",
       stats: "72-hour forecast accuracy",
     },
     {
       icon: Sparkles,
       title: "Consumer-Grade UX",
       description: "Medical software shouldn't look like it was built in 1999",
-      color: "#34d399",
-      stats: "Modern glassmorphism design",
+      color: "#4ebb8e",
+      stats: "Modern professional design",
     },
   ];
 

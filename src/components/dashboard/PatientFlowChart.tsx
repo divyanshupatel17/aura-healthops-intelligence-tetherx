@@ -100,21 +100,21 @@ export default function PatientFlowChart() {
             <AreaChart data={patientFlowData}>
               <defs>
                 <linearGradient id="flowAdm" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#34d399" stopOpacity={0.25} />
-                  <stop offset="100%" stopColor="#34d399" stopOpacity={0} />
+                  <stop offset="0%" stopColor="#4ebb8e" stopOpacity={0.25} />
+                  <stop offset="100%" stopColor="#4ebb8e" stopOpacity={0} />
                 </linearGradient>
                 <linearGradient id="flowDis" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#22d3ee" stopOpacity={0.2} />
-                  <stop offset="100%" stopColor="#22d3ee" stopOpacity={0} />
+                  <stop offset="0%" stopColor="#5eadb8" stopOpacity={0.2} />
+                  <stop offset="100%" stopColor="#5eadb8" stopOpacity={0} />
                 </linearGradient>
               </defs>
               <CartesianGrid strokeDasharray="3 3" stroke="rgba(148,163,184,0.06)" vertical={false} />
               <XAxis dataKey="time" tick={{ fontSize: 9, fill: "#94a3b8" }} axisLine={false} tickLine={false} />
               <YAxis tick={{ fontSize: 9, fill: "#94a3b8" }} axisLine={false} tickLine={false} />
               <Tooltip content={<FlowTooltip />} />
-              <Area type="monotone" dataKey="admissions" name="Admissions" stroke="#34d399" fill="url(#flowAdm)" strokeWidth={2} />
-              <Area type="monotone" dataKey="discharges" name="Discharges" stroke="#22d3ee" fill="url(#flowDis)" strokeWidth={2} />
-              <Area type="monotone" dataKey="transfers" name="Transfers" stroke="#a855f7" fill="none" strokeWidth={1.5} strokeDasharray="4 4" />
+              <Area type="monotone" dataKey="admissions" name="Admissions" stroke="#4ebb8e" fill="url(#flowAdm)" strokeWidth={2} />
+              <Area type="monotone" dataKey="discharges" name="Discharges" stroke="#5eadb8" fill="url(#flowDis)" strokeWidth={2} />
+              <Area type="monotone" dataKey="transfers" name="Transfers" stroke="#9678d3" fill="none" strokeWidth={1.5} strokeDasharray="4 4" />
             </AreaChart>
           </ResponsiveContainer>
         </div>
@@ -134,7 +134,7 @@ export default function PatientFlowChart() {
                 {patientFlowData.map((d, i) => (
                   <Cell
                     key={i}
-                    fill={d.admissions - d.discharges > 0 ? "#fbbf24" : "#34d399"}
+                    fill={d.admissions - d.discharges > 0 ? "#d4a535" : "#4ebb8e"}
                     fillOpacity={0.7}
                   />
                 ))}

@@ -35,11 +35,11 @@ export default function Sidebar() {
   const { activeTab, setActiveTab } = useDashboard();
 
   return (
-    <aside className="fixed left-0 top-0 h-screen w-[220px] glass-panel rounded-none border-r border-t-0 border-b-0 border-l-0 border-aura-border z-40 flex flex-col">
+    <aside className="fixed left-0 top-0 h-screen w-[220px] bg-[#0a0a0a] rounded-none border-r border-t-0 border-b-0 border-l-0 border-white/[0.06] z-40 flex flex-col">
       {/* Logo / Brand */}
       <div className="px-5 pt-6 pb-5">
         <div className="flex items-center gap-3">
-          <div className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-aura-cyan to-aura-violet flex items-center justify-center shrink-0 shadow-lg shadow-aura-cyan/20">
+          <div className="relative w-9 h-9 rounded-xl bg-gradient-to-br from-aura-cyan to-aura-violet flex items-center justify-center shrink-0">
             <Zap className="w-5 h-5 text-white drop-shadow" />
             <div className="absolute -top-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-aura-green border-2 border-aura-bg animate-pulse-glow" />
           </div>

@@ -10,7 +10,7 @@ export default function PerformanceMetrics() {
       value: "<100ms",
       description: "Real-time streaming",
       icon: Zap,
-      color: "#22d3ee",
+      color: "#5eadb8",
       progress: 98,
     },
     {
@@ -18,7 +18,7 @@ export default function PerformanceMetrics() {
       value: "94%",
       description: "Heuristic model",
       icon: TrendingUp,
-      color: "#a855f7",
+      color: "#9678d3",
       progress: 94,
     },
     {
@@ -26,7 +26,7 @@ export default function PerformanceMetrics() {
       value: "4.8/5",
       description: "Admin feedback",
       icon: Users,
-      color: "#34d399",
+      color: "#4ebb8e",
       progress: 96,
     },
     {
@@ -34,7 +34,7 @@ export default function PerformanceMetrics() {
       value: "99.9%",
       description: "Last 30 days",
       icon: Activity,
-      color: "#fbbf24",
+      color: "#d4a535",
       progress: 99.9,
     },
   ];
@@ -85,7 +85,7 @@ export default function PerformanceMetrics() {
                   style={{
                     width: `${metric.progress}%`,
                     background: metric.color,
-                    boxShadow: `0 0 8px ${metric.color}60`,
+
                   }}
                 />
               </div>

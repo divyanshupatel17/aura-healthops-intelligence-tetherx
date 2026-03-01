@@ -10,7 +10,7 @@ export default function VisionRoadmap() {
       title: "Integration",
       status: "In Progress",
       icon: Database,
-      color: "#22d3ee",
+      color: "#5eadb8",
       description: "Direct integration with live HL7 / FHIR standard hospital APIs for real EHR data",
       timeline: "Q2 2026",
       deliverables: [
@@ -25,7 +25,7 @@ export default function VisionRoadmap() {
       title: "True ML",
       status: "Planned",
       icon: Cpu,
-      color: "#a855f7",
+      color: "#9678d3",
       description: "Replacing heuristic forecasts with a fully trained Random Forest model on historical admissions",
       timeline: "Q3 2026",
       deliverables: [
@@ -40,7 +40,7 @@ export default function VisionRoadmap() {
       title: "Mobile",
       status: "Future",
       icon: Smartphone,
-      color: "#34d399",
+      color: "#4ebb8e",
       description: "A dedicated iOS/Android alert app notifying Ward Managers of anomalies in real-time",
       timeline: "Q4 2026",
       deliverables: [
@@ -81,9 +81,9 @@ export default function VisionRoadmap() {
           {phases.map((phase, index) => {
             const Icon = phase.icon;
             const statusConfig = {
-              "In Progress": { color: "#22d3ee", icon: Clock },
-              Planned: { color: "#a855f7", icon: Clock },
-              Future: { color: "#34d399", icon: Clock },
+              "In Progress": { color: "#5eadb8", icon: Clock },
+              Planned: { color: "#9678d3", icon: Clock },
+              Future: { color: "#4ebb8e", icon: Clock },
             };
             const StatusIcon = statusConfig[phase.status as keyof typeof statusConfig].icon;
 
@@ -96,11 +96,10 @@ export default function VisionRoadmap() {
                 {/* Phase Number Badge */}
                 <div className="flex justify-center mb-4">
                   <div
-                    className="relative w-16 h-16 rounded-2xl flex items-center justify-center shadow-lg"
+                    className="relative w-16 h-16 rounded-2xl flex items-center justify-center"
                     style={{
-                      background: `linear-gradient(135deg, ${phase.color}20, ${phase.color}05)`,
-                      border: `2px solid ${phase.color}40`,
-                      boxShadow: `0 8px 24px ${phase.color}30`,
+                      background: `linear-gradient(135deg, ${phase.color}15, ${phase.color}05)`,
+                      border: `2px solid ${phase.color}25`,
                     }}
                   >
                     <Icon className="w-7 h-7" style={{ color: phase.color }} />
@@ -108,8 +107,8 @@ export default function VisionRoadmap() {
                       className="absolute -top-2 -right-2 w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-black border-2"
                       style={{
                         background: phase.color,
-                        borderColor: "#06071a",
-                        color: "#06071a",
+                        borderColor: "#000000",
+                        color: "#000000",
                       }}
                     >
                       {phase.phase}

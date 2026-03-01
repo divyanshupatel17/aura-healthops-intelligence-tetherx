@@ -89,7 +89,7 @@ export const resolutionTimes = [
     department: "Radiology",
     avgTime: 4.5,
     unit: "hrs",
-    color: "#22d3ee",
+    color: "#5eadb8",
     target: 3,
     weeklyTrend: [3.8, 4.1, 4.0, 4.3, 4.5, 4.2, 4.5],
   },
@@ -97,7 +97,7 @@ export const resolutionTimes = [
     department: "Labs",
     avgTime: 2.1,
     unit: "hrs",
-    color: "#a855f7",
+    color: "#9678d3",
     target: 2,
     weeklyTrend: [1.9, 2.0, 2.2, 2.1, 2.3, 2.0, 2.1],
   },
@@ -105,7 +105,7 @@ export const resolutionTimes = [
     department: "Pharmacy",
     avgTime: 1.3,
     unit: "hrs",
-    color: "#34d399",
+    color: "#4ebb8e",
     target: 1.5,
     weeklyTrend: [1.2, 1.4, 1.1, 1.3, 1.5, 1.2, 1.3],
   },
@@ -113,7 +113,7 @@ export const resolutionTimes = [
     department: "Housekeeping",
     avgTime: 0.8,
     unit: "hrs",
-    color: "#fbbf24",
+    color: "#d4a535",
     target: 1,
     weeklyTrend: [0.7, 0.9, 0.8, 0.6, 0.9, 0.8, 0.8],
   },
@@ -121,7 +121,7 @@ export const resolutionTimes = [
     department: "Maintenance",
     avgTime: 3.2,
     unit: "hrs",
-    color: "#f87171",
+    color: "#d46a6a",
     target: 2.5,
     weeklyTrend: [2.8, 3.0, 3.1, 3.4, 3.2, 3.5, 3.2],
   },
@@ -230,13 +230,13 @@ export function getAskOpsResponse(query: string): AskOpsResponse {
 
 // ----- Workload Distribution -----
 export const workloadDistribution = [
-  { department: "Emergency", activeRequests: 34, staffAssigned: 28, utilizationPct: 89, color: "#f87171", trend: "+12%" },
-  { department: "ICU", activeRequests: 29, staffAssigned: 32, utilizationPct: 92, color: "#22d3ee", trend: "+5%" },
-  { department: "Radiology", activeRequests: 22, staffAssigned: 15, utilizationPct: 78, color: "#a855f7", trend: "+18%" },
-  { department: "Labs", activeRequests: 18, staffAssigned: 12, utilizationPct: 65, color: "#34d399", trend: "-3%" },
-  { department: "Pharmacy", activeRequests: 14, staffAssigned: 10, utilizationPct: 58, color: "#fbbf24", trend: "+2%" },
-  { department: "Housekeeping", activeRequests: 11, staffAssigned: 16, utilizationPct: 42, color: "#818cf8", trend: "-8%" },
-  { department: "Maintenance", activeRequests: 8, staffAssigned: 8, utilizationPct: 55, color: "#fb923c", trend: "+7%" },
+  { department: "Emergency", activeRequests: 34, staffAssigned: 28, utilizationPct: 89, color: "#d46a6a", trend: "+12%" },
+  { department: "ICU", activeRequests: 29, staffAssigned: 32, utilizationPct: 92, color: "#5eadb8", trend: "+5%" },
+  { department: "Radiology", activeRequests: 22, staffAssigned: 15, utilizationPct: 78, color: "#9678d3", trend: "+18%" },
+  { department: "Labs", activeRequests: 18, staffAssigned: 12, utilizationPct: 65, color: "#4ebb8e", trend: "-3%" },
+  { department: "Pharmacy", activeRequests: 14, staffAssigned: 10, utilizationPct: 58, color: "#d4a535", trend: "+2%" },
+  { department: "Housekeeping", activeRequests: 11, staffAssigned: 16, utilizationPct: 42, color: "#7c83c4", trend: "-8%" },
+  { department: "Maintenance", activeRequests: 8, staffAssigned: 8, utilizationPct: 55, color: "#c4854a", trend: "+7%" },
 ];
 
 // ----- Department Health Scores -----
@@ -298,12 +298,12 @@ export const patientFlowData = Array.from({ length: 12 }, (_, i) => {
 
 // ----- Bed Breakdown by Unit -----
 export const bedBreakdown = [
-  { unit: "ICU", total: 32, occupied: 29, color: "#22d3ee" },
-  { unit: "ER", total: 45, occupied: 40, color: "#a855f7" },
-  { unit: "General", total: 180, occupied: 120, color: "#34d399" },
-  { unit: "Pediatrics", total: 28, occupied: 18, color: "#fbbf24" },
-  { unit: "Maternity", total: 20, occupied: 14, color: "#fb923c" },
-  { unit: "Surgery", total: 15, occupied: 10, color: "#818cf8" },
+  { unit: "ICU", total: 32, occupied: 29, color: "#5eadb8" },
+  { unit: "ER", total: 45, occupied: 40, color: "#9678d3" },
+  { unit: "General", total: 180, occupied: 120, color: "#4ebb8e" },
+  { unit: "Pediatrics", total: 28, occupied: 18, color: "#d4a535" },
+  { unit: "Maternity", total: 20, occupied: 14, color: "#c4854a" },
+  { unit: "Surgery", total: 15, occupied: 10, color: "#7c83c4" },
 ];
 
 // ----- Shift Schedule -----

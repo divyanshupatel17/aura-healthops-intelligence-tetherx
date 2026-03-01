@@ -1,39 +1,39 @@
 @import "tailwindcss";
 
-/* ===== AURA: HealthOps Intelligence — Design System v2 ===== */
+/* ===== AURA: HealthOps Intelligence — Design System v3 (AMOLED Pro) ===== */
 
 @theme {
-  --color-aura-bg: #06071a;
-  --color-aura-bg-secondary: #0d1226;
-  --color-aura-card: rgba(13, 18, 38, 0.7);
-  --color-aura-card-solid: #0d1226;
+  --color-aura-bg: #000000;
+  --color-aura-bg-secondary: #0a0a0a;
+  --color-aura-card: #0d0d0d;
+  --color-aura-card-solid: #111111;
 
-  --color-aura-cyan: #22d3ee;
-  --color-aura-cyan-dim: rgba(34, 211, 238, 0.1);
-  --color-aura-cyan-mid: rgba(34, 211, 238, 0.22);
+  --color-aura-cyan: #5eadb8;
+  --color-aura-cyan-dim: rgba(94, 173, 184, 0.08);
+  --color-aura-cyan-mid: rgba(94, 173, 184, 0.15);
 
-  --color-aura-violet: #a855f7;
-  --color-aura-violet-dim: rgba(168, 85, 247, 0.1);
-  --color-aura-violet-mid: rgba(168, 85, 247, 0.22);
+  --color-aura-violet: #9678d3;
+  --color-aura-violet-dim: rgba(150, 120, 211, 0.08);
+  --color-aura-violet-mid: rgba(150, 120, 211, 0.15);
 
-  --color-aura-blue: #3b82f6;
-  --color-aura-blue-dim: rgba(59, 130, 246, 0.1);
+  --color-aura-blue: #6889c4;
+  --color-aura-blue-dim: rgba(104, 137, 196, 0.08);
 
-  --color-aura-border: rgba(34, 211, 238, 0.09);
-  --color-aura-border-strong: rgba(34, 211, 238, 0.2);
-  --color-aura-border-violet: rgba(168, 85, 247, 0.13);
+  --color-aura-border: rgba(255, 255, 255, 0.06);
+  --color-aura-border-strong: rgba(255, 255, 255, 0.12);
+  --color-aura-border-violet: rgba(150, 120, 211, 0.12);
 
-  --color-aura-text: #cbd5e1;
-  --color-aura-text-dim: #64748b;
-  --color-aura-text-bright: #f1f5f9;
-  --color-aura-text-muted: #475569;
+  --color-aura-text: #b0b8c4;
+  --color-aura-text-dim: #5a6577;
+  --color-aura-text-bright: #e2e6eb;
+  --color-aura-text-muted: #3d4656;
 
-  --color-aura-green: #34d399;
-  --color-aura-green-dim: rgba(52, 211, 153, 0.1);
-  --color-aura-amber: #fbbf24;
-  --color-aura-amber-dim: rgba(251, 191, 36, 0.1);
-  --color-aura-red: #f87171;
-  --color-aura-red-dim: rgba(248, 113, 113, 0.1);
+  --color-aura-green: #4ebb8e;
+  --color-aura-green-dim: rgba(78, 187, 142, 0.08);
+  --color-aura-amber: #d4a535;
+  --color-aura-amber-dim: rgba(212, 165, 53, 0.08);
+  --color-aura-red: #d46a6a;
+  --color-aura-red-dim: rgba(212, 106, 106, 0.08);
 
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
@@ -46,22 +46,19 @@ html {
 }
 
 body {
-  background:
-    radial-gradient(ellipse 110% 70% at 50% -10%, rgba(34, 211, 238, 0.045) 0%, transparent 60%),
-    radial-gradient(ellipse 70% 50% at 85% 65%, rgba(168, 85, 247, 0.03) 0%, transparent 50%),
-    linear-gradient(160deg, #06071a 0%, #0d1226 45%, #06071a 100%);
+  background: #000000;
   color: var(--color-aura-text);
   font-family: var(--font-sans);
   min-height: 100vh;
   overflow-x: hidden;
 }
 
-/* Subtle dot-grid overlay */
+/* Subtle grid overlay — very faint for depth */
 body::before {
   content: '';
   position: fixed;
   inset: 0;
-  background-image: radial-gradient(rgba(34, 211, 238, 0.06) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px);
   background-size: 32px 32px;
   pointer-events: none;
   z-index: -1;
@@ -69,67 +66,59 @@ body::before {
 
 /* Content stacking — dot grid uses z-index:-1 so no override needed */
 
-/* ===== Glassmorphism Panels ===== */
+/* ===== Solid Dark Panels (AMOLED) ===== */
 .glass-panel {
-  background: rgba(13, 18, 38, 0.62);
-  backdrop-filter: blur(20px) saturate(1.3);
-  -webkit-backdrop-filter: blur(20px) saturate(1.3);
-  border: 1px solid rgba(34, 211, 238, 0.08);
+  background: #0d0d0d;
+  border: 1px solid rgba(255, 255, 255, 0.06);
   border-radius: 16px;
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  transition: border-color 0.25s ease;
 }
 
 .glass-panel:hover {
-  border-color: rgba(34, 211, 238, 0.14);
+  border-color: rgba(255, 255, 255, 0.10);
 }
 
 .glass-panel-violet {
-  background: rgba(13, 18, 38, 0.65);
-  backdrop-filter: blur(20px) saturate(1.3);
-  -webkit-backdrop-filter: blur(20px) saturate(1.3);
-  border: 1px solid rgba(168, 85, 247, 0.12);
+  background: #0d0d0d;
+  border: 1px solid rgba(150, 120, 211, 0.10);
   border-radius: 16px;
 }
 
 .glass-panel-red {
-  background: rgba(22, 8, 12, 0.65);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(248, 113, 113, 0.18);
+  background: #0d0d0d;
+  border: 1px solid rgba(212, 106, 106, 0.12);
   border-radius: 16px;
 }
 
 .glass-panel-green {
-  background: rgba(8, 22, 16, 0.65);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(52, 211, 153, 0.15);
+  background: #0d0d0d;
+  border: 1px solid rgba(78, 187, 142, 0.10);
   border-radius: 16px;
 }
 
-/* ===== Glow Effects ===== */
+/* ===== Subtle Accents (no neon glow) ===== */
 .glow-cyan {
-  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.04), 0 4px 28px rgba(34, 211, 238, 0.09);
+  box-shadow: none;
 }
 
 .glow-violet {
-  box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.04), 0 4px 28px rgba(168, 85, 247, 0.11);
+  box-shadow: none;
 }
 
 .glow-red {
-  box-shadow: 0 0 0 1px rgba(248, 113, 113, 0.04), 0 4px 28px rgba(248, 113, 113, 0.12);
+  box-shadow: none;
 }
 
 .glow-green {
-  box-shadow: 0 0 0 1px rgba(52, 211, 153, 0.04), 0 4px 28px rgba(52, 211, 153, 0.08);
+  box-shadow: none;
 }
 
 .text-glow-cyan {
-  text-shadow: 0 0 10px rgba(34, 211, 238, 0.5), 0 0 20px rgba(34, 211, 238, 0.2);
+  text-shadow: none;
 }
 
 .text-glow-violet {
-  text-shadow: 0 0 10px rgba(168, 85, 247, 0.5), 0 0 20px rgba(168, 85, 247, 0.2);
+  text-shadow: none;
 }
 
 /* ===== Animations ===== */
@@ -169,8 +158,8 @@ body::before {
 }
 
 @keyframes glow-pulse {
-  0%, 100% { box-shadow: 0 0 20px rgba(34, 211, 238, 0.3); }
-  50% { box-shadow: 0 0 40px rgba(34, 211, 238, 0.6); }
+  0%, 100% { box-shadow: none; }
+  50% { box-shadow: none; }
 }
 
 @keyframes bounce-subtle {
@@ -221,13 +210,13 @@ body::before {
 /* ===== Section Divider ===== */
 .section-divider {
   height: 1px;
-  background: linear-gradient(to right, transparent, rgba(34, 211, 238, 0.12), transparent);
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.06), transparent);
 }
 
 /* ===== Focus ring ===== */
 button:focus-visible,
 input:focus-visible {
-  outline: 2px solid rgba(34, 211, 238, 0.45);
+  outline: 2px solid rgba(150, 120, 211, 0.35);
   outline-offset: 2px;
 }
 
@@ -238,16 +227,16 @@ input:focus-visible {
 }
 
 ::-webkit-scrollbar-track {
-  background: rgba(6, 7, 26, 0.4);
+  background: rgba(0, 0, 0, 0.4);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(34, 211, 238, 0.15);
+  background: rgba(255, 255, 255, 0.1);
   border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(34, 211, 238, 0.28);
+  background: rgba(255, 255, 255, 0.18);
 }
 
 /* ===== Custom Slider ===== */
@@ -261,7 +250,7 @@ input[type="range"] {
 
 input[type="range"]::-webkit-slider-runnable-track {
   height: 5px;
-  background: linear-gradient(to right, #34d399, #fbbf24, #f87171);
+  background: linear-gradient(to right, #4ebb8e, #d4a535, #d46a6a);
   border-radius: 3px;
   opacity: 0.75;
 }
@@ -271,22 +260,22 @@ input[type="range"]::-webkit-slider-thumb {
   appearance: none;
   width: 18px;
   height: 18px;
-  background: #22d3ee;
+  background: #5eadb8;
   border-radius: 50%;
-  border: 2.5px solid #06071a;
-  box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
+  border: 2.5px solid #000000;
+  box-shadow: none;
   margin-top: -6.5px;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.15s ease;
 }
 
 input[type="range"]::-webkit-slider-thumb:hover {
   transform: scale(1.15);
-  box-shadow: 0 0 18px rgba(34, 211, 238, 0.85);
+  box-shadow: none;
 }
 
 input[type="range"]::-moz-range-track {
   height: 5px;
-  background: linear-gradient(to right, #34d399, #fbbf24, #f87171);
+  background: linear-gradient(to right, #4ebb8e, #d4a535, #d46a6a);
   border-radius: 3px;
   opacity: 0.75;
 }
@@ -294,10 +283,10 @@ input[type="range"]::-moz-range-track {
 input[type="range"]::-moz-range-thumb {
   width: 18px;
   height: 18px;
-  background: #22d3ee;
+  background: #5eadb8;
   border-radius: 50%;
-  border: 2.5px solid #06071a;
-  box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
+  border: 2.5px solid #000000;
+  box-shadow: none;
   cursor: pointer;
 }
 
@@ -316,33 +305,33 @@ input[type="range"]::-moz-range-thumb {
 }
 
 .neon-badge-cyan {
-  background: rgba(34, 211, 238, 0.08);
-  color: #22d3ee;
-  border: 1px solid rgba(34, 211, 238, 0.22);
+  background: rgba(94, 173, 184, 0.08);
+  color: #5eadb8;
+  border: 1px solid rgba(94, 173, 184, 0.15);
 }
 
 .neon-badge-violet {
-  background: rgba(168, 85, 247, 0.08);
-  color: #a855f7;
-  border: 1px solid rgba(168, 85, 247, 0.22);
+  background: rgba(150, 120, 211, 0.08);
+  color: #9678d3;
+  border: 1px solid rgba(150, 120, 211, 0.15);
 }
 
 .neon-badge-red {
-  background: rgba(248, 113, 113, 0.08);
-  color: #f87171;
-  border: 1px solid rgba(248, 113, 113, 0.22);
+  background: rgba(212, 106, 106, 0.08);
+  color: #d46a6a;
+  border: 1px solid rgba(212, 106, 106, 0.15);
 }
 
 .neon-badge-amber {
-  background: rgba(251, 191, 36, 0.08);
-  color: #fbbf24;
-  border: 1px solid rgba(251, 191, 36, 0.22);
+  background: rgba(212, 165, 53, 0.08);
+  color: #d4a535;
+  border: 1px solid rgba(212, 165, 53, 0.15);
 }
 
 .neon-badge-green {
-  background: rgba(52, 211, 153, 0.08);
-  color: #34d399;
-  border: 1px solid rgba(52, 211, 153, 0.22);
+  background: rgba(78, 187, 142, 0.08);
+  color: #4ebb8e;
+  border: 1px solid rgba(78, 187, 142, 0.15);
 }
 
 /* ===== Live Pulse Ring ===== */
@@ -358,6 +347,6 @@ input[type="range"]::-moz-range-thumb {
   position: absolute;
   inset: -3px;
   border-radius: 50%;
-  border: 1.5px solid rgba(52, 211, 153, 0.4);
+  border: 1.5px solid rgba(78, 187, 142, 0.3);
   animation: pulse-ring 2.5s ease-in-out infinite;
 }

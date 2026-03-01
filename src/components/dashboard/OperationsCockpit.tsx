@@ -9,7 +9,7 @@ export default function OperationsCockpit() {
       icon: Eye,
       title: "Real-Time Visibility",
       description: "Live monitoring of hospital-wide bed capacity and resource bottlenecks",
-      color: "#22d3ee",
+      color: "#5eadb8",
       gradient: "from-aura-cyan to-aura-blue",
       features: ["Instant status updates", "Cross-department view", "Resource tracking"],
     },
@@ -17,7 +17,7 @@ export default function OperationsCockpit() {
       icon: TrendingUp,
       title: "Predictive Forecasting",
       description: "Heuristic forecasting returning 24-72 hours to prevent capacity breaches before they happen",
-      color: "#a855f7",
+      color: "#9678d3",
       gradient: "from-aura-violet to-purple-600",
       features: ["72-hour projection", "Risk band analysis", "Scenario simulation"],
     },
@@ -25,7 +25,7 @@ export default function OperationsCockpit() {
       icon: MessageSquare,
       title: "Active AI Interrogation",
       description: "Natural language ops assistant using natural language LLMs",
-      color: "#34d399",
+      color: "#4ebb8e",
       gradient: "from-aura-green to-emerald-600",
       features: ["Natural language queries", "Context-aware insights", "Dashboard integration"],
     },
@@ -67,14 +67,14 @@ export default function OperationsCockpit() {
               <div className="relative glass-panel p-5 h-full transition-all duration-300 hover:scale-[1.02] cursor-default animate-slide-up">
                 {/* Ambient Glow */}
                 <div
-                  className="absolute -top-12 -right-12 w-40 h-40 rounded-full blur-3xl opacity-[0.08] transition-opacity duration-500 group-hover:opacity-[0.15] pointer-events-none"
+                  className="absolute -top-12 -right-12 w-40 h-40 rounded-full blur-3xl opacity-[0.04] transition-opacity duration-500 group-hover:opacity-[0.08] pointer-events-none"
                   style={{ background: pillar.color }}
                 />
 
                 {/* Icon */}
                 <div
                   className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${pillar.gradient} flex items-center justify-center mb-4 shadow-lg transition-transform duration-300 group-hover:scale-110`}
-                  style={{ boxShadow: `0 8px 24px ${pillar.color}40` }}
+                  style={{ boxShadow: `0 4px 12px ${pillar.color}15` }}
                 >
                   <Icon className="w-7 h-7 text-white" />
                 </div>
